@@ -60,29 +60,29 @@ This profile highlights projects I have built or studied. Each project links to 
 
 ## `04` / Selected Projects
 
-### [Network Tools Â· Bash, Linux & Networking](https://github.com/jonatasgutz/solyd-shell-network-tools)
+### [Network Tools - Bash, Linux & Networking](https://github.com/jonatasgutz/solyd-shell-network-tools)
 
-**Goal** â€” Practice Linux and networking concepts with shell scripts.
+**Goal** - Practice Linux and networking concepts with shell scripts.
 
-**Features** â€” The project describes Bash scripts for querying network and network-interface information.
+**Features** - The project describes Bash scripts for querying network and network-interface information.
 
-**Demo** â€” No hosted demo is available. See the [project repository](https://github.com/jonatasgutz/solyd-shell-network-tools).
+**Demo** - No hosted demo is available. See the [project repository](https://github.com/jonatasgutz/solyd-shell-network-tools).
 
 ### [Python Calculator](https://github.com/jonatasgutz/calculadora-python)
 
-**Goal** â€” Build a calculator and practice input validation, testing, and a small web interface.
+**Goal** - Build a calculator and practice input validation, testing, and a small web interface.
 
-**Features** â€” Four arithmetic operations, decimal and negative numbers, division-by-zero protection, an interactive terminal app, a responsive web interface, and unit tests.
+**Features** - Four arithmetic operations, decimal and negative numbers, division-by-zero protection, an interactive terminal app, a responsive web interface, and unit tests.
 
-**Try it locally** â€” The [README](https://github.com/jonatasgutz/calculadora-python#readme) includes setup and run instructions for the terminal app and web interface.
+**Try it locally** - The [README](https://github.com/jonatasgutz/calculadora-python#readme) includes setup and run instructions for the terminal app and web interface.
 
 ### [Python Fundamentals & Contact Agenda](https://github.com/jonatasgutz/solyd-introducao-python-projeto-1)
 
-**Goal** â€” Practice core Python concepts through course exercises and an interactive contact agenda.
+**Goal** - Practice core Python concepts through course exercises and an interactive contact agenda.
 
-**Features** â€” Lists, tuples, dictionaries, sets, loops, error handling, text and CSV files, and contact registration, search, editing, deletion, and persistence.
+**Features** - Lists, tuples, dictionaries, sets, loops, error handling, text and CSV files, and contact registration, search, editing, deletion, and persistence.
 
-**Try it locally** â€” The [README](https://github.com/jonatasgutz/solyd-introducao-python-projeto-1#readme) explains how to run the exercises and agenda with Python 3.
+**Try it locally** - The [README](https://github.com/jonatasgutz/solyd-introducao-python-projeto-1#readme) explains how to run the exercises and agenda with Python 3.
 
 > Future projects in Python, Linux, and cybersecurity will be added here as they are published.
 
