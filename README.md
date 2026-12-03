@@ -2,61 +2,80 @@
 
 # Jonatas Gutz
 
-### Cybersecurity Student | Python Developer
+<img alt="Cybersecurity Student | Python Developer" src="https://img.shields.io/badge/Cybersecurity%20Student%20%7C%20Python%20Developer-0d1117?style=flat&labelColor=238636">
 
-Technology student exploring cybersecurity, software development, and computer networks.
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-jonatasgutz-181717?style=flat&logo=github)](https://github.com/jonatasgutz)
+Technology student exploring cybersecurity, programming, computer networks, and artificial intelligence.
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-jonatasgutz-0d1117?style=flat&logo=github&logoColor=3fb950)](https://github.com/jonatasgutz)
+[![Featured project](https://img.shields.io/badge/Featured%20project-shell--network--tools-0d1117?style=flat&logo=github&logoColor=3fb950)](https://github.com/jonatasgutz/solyd-shell-network-tools)
 
 </div>
 
-## About Me
+```console
+$ ./profile_init.sh
+> Loading profile...
+> Interests: cybersecurity, Python, networking, AI
+> Status: learning through study, hands-on labs, and personal projects
+```
 
-I am a technology student interested in cybersecurity, programming, computer networking, and artificial intelligence. I am building my skills through theoretical study, hands-on labs, and personal projects.
+## 01. About Me
 
-## Tech Stack
+I am a technology student interested in cybersecurity, programming, computer networking, and artificial intelligence. I am developing my skills through theoretical study, practical labs, and projects of my own.
 
-The technologies and topics below reflect what I study and use as I continue learning.
+## 02. Tech Stack
+
+Tools and topics I study and use:
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-Learning-3776AB?style=flat&logo=python&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-Learning-FCC624?style=flat&logo=linux&logoColor=black">
-  <img alt="Shell Script" src="https://img.shields.io/badge/Shell%20Script-Learning-4EAA25?style=flat&logo=gnubash&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-Learning-F05032?style=flat&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Learning-181717?style=flat&logo=github&logoColor=white">
-  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-Learning-007ACC?style=flat&logo=visualstudiocode&logoColor=white">
-  <img alt="Computer Networking" src="https://img.shields.io/badge/Computer%20Networking-Learning-2F855A?style=flat">
-  <img alt="Cybersecurity" src="https://img.shields.io/badge/Cybersecurity-Learning-238636?style=flat">
+  <img alt="Python" src="https://img.shields.io/badge/Python-Learning-0d1117?style=flat&logo=python&logoColor=3fb950">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-Learning-0d1117?style=flat&logo=linux&logoColor=3fb950">
+  <img alt="Shell Script" src="https://img.shields.io/badge/Shell%20Script-Learning-0d1117?style=flat&logo=gnubash&logoColor=3fb950">
+  <img alt="Git" src="https://img.shields.io/badge/Git-Learning-0d1117?style=flat&logo=git&logoColor=3fb950">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Learning-0d1117?style=flat&logo=github&logoColor=3fb950">
+  <img alt="VS%20Code" src="https://img.shields.io/badge/VS%20Code-Learning-0d1117?style=flat&logo=visualstudiocode&logoColor=3fb950">
+  <img alt="Computer Networking" src="https://img.shields.io/badge/Computer%20Networking-Learning-0d1117?style=flat&logoColor=3fb950">
+  <img alt="Cybersecurity" src="https://img.shields.io/badge/Cybersecurity-Learning-0d1117?style=flat&logoColor=3fb950">
 </p>
 
-## Current Focus
+## 03. Current Focus
 
-- Strengthening Python programming fundamentals.
-- Practicing Linux and shell scripting in hands-on labs.
-- Building a solid foundation in computer networking and cybersecurity.
-- Exploring how artificial intelligence connects with software and security.
+```console
+$ cat current_focus.txt
+[+] Strengthening Python fundamentals
+[+] Practicing Linux and shell scripting in hands-on labs
+[+] Building foundations in networking and cybersecurity
+[+] Exploring the intersection of artificial intelligence and technology
+```
 
-## Featured Projects
+## 04. Featured Projects
 
 | Project | Description |
 | --- | --- |
 | [solyd-shell-network-tools](https://github.com/jonatasgutz/solyd-shell-network-tools) | Shell scripts for querying network and network interface information. |
 
-Python and cybersecurity projects will be featured here as they are built and published.
+```text
+> Future projects: Python | Cybersecurity
+```
 
-## GitHub Statistics
+## 05. GitHub Statistics
 
 <p>
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/jonatasgutz?style=flat&logo=github&label=followers">
-  <img alt="Public repositories" src="https://img.shields.io/github/repos/jonatasgutz?style=flat&logo=github&label=public%20repos">
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/jonatasgutz?style=flat&logo=github&label=followers&color=0d1117&logoColor=3fb950">
+  <img alt="Public repositories" src="https://img.shields.io/github/repos/jonatasgutz?style=flat&logo=github&label=public%20repos&color=0d1117&logoColor=3fb950">
 </p>
 
-<a href="https://github.com/jonatasgutz"><img alt="GitHub Streak" width="100%" src="https://streak-stats.demolab.com?user=jonatasgutz&theme=github-dark-blue&hide_border=true"></a>
+[![GitHub Streak](https://streak-stats.demolab.com?user=jonatasgutz&theme=github-dark-blue&hide_border=true)](https://github.com/jonatasgutz)
 
-## GitHub Activity
+## 06. GitHub Activity
 
-View my [GitHub profile](https://github.com/jonatasgutz) for my contribution calendar and recent public activity.
+See my [contribution history and recent activity](https://github.com/jonatasgutz).
 
-## Contact
+## 07. Contact
 
-- GitHub: [@jonatasgutz](https://github.com/jonatasgutz)
+```text
+GitHub  ->  https://github.com/jonatasgutz
+```
