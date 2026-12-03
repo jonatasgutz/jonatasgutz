@@ -64,7 +64,7 @@ This profile highlights projects I have built or studied. Each project links to 
 
 **Goal** - Practice Linux and networking concepts with shell scripts.
 
-**Features** - The project describes Bash scripts for querying network and network-interface information.
+**Status** - A study repository for Bash, Linux, and networking. It currently contains documentation only; no executable scripts have been published yet.
 
 **Demo** - No hosted demo is available. See the [project repository](https://github.com/jonatasgutz/solyd-shell-network-tools).
 
