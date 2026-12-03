@@ -84,6 +84,14 @@ This profile highlights projects I have built or studied. Each project links to 
 
 **Try it locally** - The [README](https://github.com/jonatasgutz/solyd-introducao-python-projeto-1#readme) explains how to run the exercises and agenda with Python 3.
 
+### [Sabor Express - Restaurant Menu](https://github.com/jonatasgutz/curso-python-1-aula_4)
+
+**Goal** - Practice Python functions, lists, dictionaries, and control flow in a terminal application.
+
+**Features** - Register restaurants, list their categories and status, and toggle whether a restaurant is active. Data is kept in memory while the application runs.
+
+**Demo** - No hosted demo is available. The [source repository](https://github.com/jonatasgutz/curso-python-1-aula_4) contains the application.
+
 > Future projects in Python, Linux, and cybersecurity will be added here as they are published.
 
 ## `05` / GitHub Activity
